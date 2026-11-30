@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T06:56:51.240346+00:00",
+ "updated": "2026-11-30T07:19:41.475336+00:00",
  "stories": [
   {
    "id": "8849709829",
@@ -239,19 +239,25 @@
     "Pladis"
    ],
    "categories": [
-    "Sustainability",
-    "ESG"
+    "ESG",
+    "Sustainability"
    ],
    "materials": [],
    "summary": [
     "The food manufacturer behind McVitie's biscuits and Jacob's crackers has formally secured validation from the Science Based Targets initiative (SBTi) for its 2034 emissions targets.",
     "As part of the validated climate goals, the company is aiming to achieve a 58.8 per cent reduction in its direct emissions by 2034.",
-    "The targets apply to the business behind well-known food brands, including Chocolate Digestives, Penguin bars, and Jacob's Cream Crackers."
+    "The targets apply to the business behind well-known food brands, including Chocolate Digestives, Penguin bars, and Jacob's Cream Crackers.",
+    "Update, 09 Oct: The manufacturer of McVitie's biscuits and Jacob's crackers has secured Science Based Targets initiative (SBTi) validation for its 2034 climate goals."
    ],
    "sources": [
     {
      "name": "Business Green",
      "url": "https://www.businessgreen.com/news/4537073/mcvities-maker-secures-sbti-validation-2034-emissions-goals?im_debug=mp%3Bim_debug%3D",
+     "date": "2026-10-09T04:19:00+00:00"
+    },
+    {
+     "name": "Business Green",
+     "url": "https://www.businessgreen.com/news/4537073/mcvities-maker-secures-sbti-validation-2034-emissions-goals?im_debug=1",
      "date": "2026-10-09T04:19:00+00:00"
     }
    ],
@@ -725,18 +731,24 @@
    "summary": [
     "Barclays analyst Warren Ackerman has maintained a Buy rating on Reckitt (RKT) with a price target of £63.00. Across the broader market, the analyst consensus on Reckitt stands at a Moderate Buy, with an average price target of p6,314.20.",
     "The rating follows Reckitt's earnings report for the quarter ending June 30, in which the company recorded quarterly revenue of p6.41 billion and a net profit of p652 million. This represents a decline from the same period last year, when the company reported revenue of p6.98 billion and a net profit of p958 million.",
-    "Additionally, corporate insider sentiment for the company remains positive based on activity among 27 insiders. Over the past quarter, corporate insiders increased their share purchases of RKT compared to activity recorded earlier in the year."
+    "Additionally, corporate insider sentiment for the company remains positive based on activity among 27 insiders. Over the past quarter, corporate insiders increased their share purchases of RKT compared to activity recorded earlier in the year.",
+    "Update, 28 Nov: Bernstein analyst Callum Elliott has maintained a Buy rating on Reckitt (RKT) with a price target of £75.00. The analyst, who covers the Consumer Defensive sector, maintains a Buy stance alongside Goldman Sachs, which also reaffirmed a Buy rating on November 23 with a price target of p6,500.00."
    ],
    "sources": [
     {
      "name": "The Globe and Mail",
      "url": "https://www.theglobeandmail.com/investing/markets/stocks/RBGLY/pressreleases/8890344/barclays-sticks-to-their-buy-rating-for-reckitt-rkt/",
      "date": "2026-11-17T23:31:00+00:00"
+    },
+    {
+     "name": "The Globe and Mail",
+     "url": "https://www.theglobeandmail.com/investing/markets/stocks/RBGLY/pressreleases/9044409/bernstein-reaffirms-their-buy-rating-on-reckitt-rkt/",
+     "date": "2026-11-28T07:49:00+00:00"
     }
    ],
    "image": null,
    "first_seen": "2026-11-17T23:31:00+00:00",
-   "updated": "2026-11-17T23:31:00+00:00",
+   "updated": "2026-11-28T07:49:00+00:00",
    "matched": "Reckitt named in headline or opening paragraphs; topic keywords found"
   }
  ]
