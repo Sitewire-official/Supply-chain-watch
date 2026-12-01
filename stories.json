@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T07:19:41.475336+00:00",
+ "updated": "2026-12-01T08:15:40.898343+00:00",
  "stories": [
   {
    "id": "8849709829",
@@ -247,7 +247,8 @@
     "The food manufacturer behind McVitie's biscuits and Jacob's crackers has formally secured validation from the Science Based Targets initiative (SBTi) for its 2034 emissions targets.",
     "As part of the validated climate goals, the company is aiming to achieve a 58.8 per cent reduction in its direct emissions by 2034.",
     "The targets apply to the business behind well-known food brands, including Chocolate Digestives, Penguin bars, and Jacob's Cream Crackers.",
-    "Update, 09 Oct: The manufacturer of McVitie's biscuits and Jacob's crackers has secured Science Based Targets initiative (SBTi) validation for its 2034 climate goals."
+    "Update, 09 Oct: The manufacturer of McVitie's biscuits and Jacob's crackers has secured Science Based Targets initiative (SBTi) validation for its 2034 climate goals.",
+    "Update, 09 Oct: The manufacturer behind McVitie's biscuits and Jacob's crackers has officially secured validation from the Science Based Targets initiative (SBTi) for its 2034 climate goals."
    ],
    "sources": [
     {
@@ -258,6 +259,11 @@
     {
      "name": "Business Green",
      "url": "https://www.businessgreen.com/news/4537073/mcvities-maker-secures-sbti-validation-2034-emissions-goals?im_debug=1",
+     "date": "2026-10-09T04:19:00+00:00"
+    },
+    {
+     "name": "Business Green",
+     "url": "https://www.businessgreen.com/news/4537073/mcvities-maker-secures-sbti-validation-2034-emissions-goals",
      "date": "2026-10-09T04:19:00+00:00"
     }
    ],
@@ -749,6 +755,34 @@
    "image": null,
    "first_seen": "2026-11-17T23:31:00+00:00",
    "updated": "2026-11-28T07:49:00+00:00",
+   "matched": "Reckitt named in headline or opening paragraphs; topic keywords found"
+  },
+  {
+   "id": "6923249580",
+   "title": "How Is Reckitt Benckiser (LSE:RKT) Building Its North America Growth Case This Week?",
+   "companies": [
+    "Reckitt"
+   ],
+   "categories": [
+    "Business & Commercial",
+    "Economic"
+   ],
+   "materials": [],
+   "summary": [
+    "Reckitt Benckiser recently held a live-streamed 'Reckitt Focus On' shareholder seminar detailing why North America is central to its long-term growth strategy. The consumer health and hygiene group focused on its brands across hygiene, health, and nutrition, alongside its omnichannel sales execution combining retail partnerships and e-commerce channels. Management also highlighted investments in local manufacturing and distribution capacity in North America to shorten supply chains and improve service levels, noting that no new material financial or trading information was disclosed.",
+    "Separately, the FTSE 100 group confirmed the completion of the sale of its Russia hygiene business to Arnest Management following all required approvals. As a result, the business is now excluded from Reckitt's like-for-like net revenue growth metrics, leading to restated growth figures for the most recent quarter and year to date. Reckitt expects no material impact on its current-year adjusted operating earnings or adjusted earnings per share from the deal.",
+    "Alongside portfolio reshaping around core health, hygiene, and nutrition categories, Reckitt has maintained an active capital return programme, filing regular share buyback transactions through November. The group also admitted debt issuance under its euro medium-term note programme to trading earlier this month to increase funding flexibility. Meanwhile, market observers continue to monitor progress on core brand growth, non-core unit separations, and updates regarding litigation issues."
+   ],
+   "sources": [
+    {
+     "name": "Kalkine Media",
+     "url": "https://kalkinemedia.com/uk/stocks/bluechip/how-is-reckitt-benckiser-lserkt-building-its-north-america-growth-case-this-week",
+     "date": "2026-11-30T03:06:00+00:00"
+    }
+   ],
+   "image": "https://kalkinemedia.com/storage/uploads/original/shutterstock_1434738593_11_30_2026_11_06_07_932162.jpg",
+   "first_seen": "2026-11-30T03:06:00+00:00",
+   "updated": "2026-11-30T03:06:00+00:00",
    "matched": "Reckitt named in headline or opening paragraphs; topic keywords found"
   }
  ]
