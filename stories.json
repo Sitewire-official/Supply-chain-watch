@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T08:14:34.674300+00:00",
+ "updated": "2026-12-04T07:05:03.671263+00:00",
  "stories": [
   {
    "id": "8849709829",
@@ -286,13 +286,19 @@
    "summary": [
     "McVitie’s and Jacob’s owner Pladis has pledged to maintain investments across its factories and brands despite experiencing a decline in profits. The company announced its intention to move forward with global investments following what it characterized as a resilient year.",
     "The decrease in profitability occurs against a backdrop of ongoing economic challenges. Pladis noted that persistent inflation and economic uncertainty continue to impact the business landscape.",
-    "Despite these ongoing financial and macroeconomic pressures, the global company remains committed to funding its operational facilities and supporting its product brands."
+    "Despite these ongoing financial and macroeconomic pressures, the global company remains committed to funding its operational facilities and supporting its product brands.",
+    "Update, 16 Sep: Global snacking giant Pladis, the owner of brands including McVitie's and Jacob's, reported revenues of £3.3bn for 2025, representing a 1.2% increase from 2024. However, the company experienced a decline in profitability, with operating profits dropping from £344.4m to £301.6m and pre-tax profits falling from £181m to £49m. Chairman Murat Ülker attributed the profit squeeze to external pressures including commodity inflation, currency volatility, household budget constraints, and market competition."
    ],
    "sources": [
     {
      "name": "MSN",
      "url": "https://www.msn.com/en-gb/money/general/mcvitie-s-owner-pladis-sees-profits-fall-but-vows-to-continue-its-global-investment-after-resilient-year/ar-AA2cqx21",
      "date": "2026-09-17T05:12:00+00:00"
+    },
+    {
+     "name": "Yahoo News UK",
+     "url": "https://uk.news.yahoo.com/mcvitie-owner-pladis-sees-profits-121517897.html",
+     "date": "2026-09-16T22:15:00+00:00"
     }
    ],
    "image": null,
@@ -585,34 +591,6 @@
    "matched": "Pladis named in headline or opening paragraphs; topic keywords found"
   },
   {
-   "id": "2273723684",
-   "title": "J.P. Morgan and Barclays Issue Positive Reports on Reckitt",
-   "companies": [
-    "Reckitt"
-   ],
-   "categories": [
-    "Business & Commercial",
-    "Economic"
-   ],
-   "materials": [],
-   "summary": [
-    "J.P. Morgan analyst Celine Pannuti CFA has upgraded Reckitt to a Buy rating with a price target set at £65.00. TipRanks notes that Pannuti has an average return of -1.7% and a 40.65% success rate. In a simultaneous report, Barclays maintained its Buy rating on Reckitt stock with a price target of £58.00.",
-    "Reckitt's latest financial disclosure for the quarter ending June 30 reported quarterly revenue of p6.41 billion alongside a net profit of p652 million. In the corresponding quarter of the previous year, the company had recorded p6.98 billion in revenue and p958 million in net profit.",
-    "Tracking of corporate insider activity involving 29 insiders reveals positive sentiment for the stock. Over the past quarter, insider purchases of Reckitt shares increased compared to insider buying levels recorded earlier in the year."
-   ],
-   "sources": [
-    {
-     "name": "The Globe and Mail",
-     "url": "https://www.theglobeandmail.com/investing/markets/stocks/RBGLY/pressreleases/4393139/positive-report-for-reckitt-rkt-from-j-p-morgan/",
-     "date": "2026-09-04T18:44:00+00:00"
-    }
-   ],
-   "image": null,
-   "first_seen": "2026-09-04T18:44:00+00:00",
-   "updated": "2026-09-04T18:44:00+00:00",
-   "matched": "Reckitt named in headline or opening paragraphs; topic keywords found"
-  },
-  {
    "id": "5038624140",
    "title": "Ogilvy appointed as global agency of record for Reckitt's Veet brand",
    "companies": [
@@ -784,6 +762,62 @@
    "first_seen": "2026-11-30T03:06:00+00:00",
    "updated": "2026-11-30T03:06:00+00:00",
    "matched": "Reckitt named in headline or opening paragraphs; topic keywords found"
+  },
+  {
+   "id": "5401880740",
+   "title": "Pladis takes flagship snack brand into Easter confectionery aisle",
+   "companies": [
+    "Pladis"
+   ],
+   "categories": [
+    "Business & Commercial"
+   ],
+   "materials": [
+    "Cocoa"
+   ],
+   "summary": [
+    "Pladis has announced the launch of two new Easter eggs under its McVitie's brand ahead of the Christmas retail season. The release includes the McVitie’s Digestives Milk Chocolate Loaded Egg and the McVitie’s Hobnobs Milk Chocolate Loaded Egg, bringing the company's established biscuit lines into Easter confectionery formats.",
+    "The new products combine smooth milk chocolate with signature biscuit pieces to offer both crunch and flavor. According to Pladis brand manager for seasonal confectionery Emma Johnson, the launch aims to leverage McVitie's biscuit credentials to satisfy consumer demand for textured and indulgent seasonal treats.",
+    "The early product announcement, occurring months before Easter, comes as confectionery manufacturers compete for limited supermarket shelf space and retail visibility. Easter eggs continue to serve as a vital gifting format within the seasonal confectionery market, prompting companies to focus on prominent packaging and brand extension."
+   ],
+   "sources": [
+    {
+     "name": "Confectionery News",
+     "url": "https://www.confectionerynews.com/Article/2026/12/02/pladis-takes-mcvities-from-biscuits-to-easter-eggs/",
+     "date": "2026-12-02T04:19:00+00:00"
+    }
+   ],
+   "image": "https://www.confectionerynews.com/resizer/v2/OGFHMTRUZZESJNZAPHNXLR5E2E.jpg?auth=fa3d7caceb6134d8b4e132a7cf82aabc8b429f11cb425648baacab74626495c3&amp;width=1200&amp;height=630&amp;smart=true",
+   "first_seen": "2026-12-02T04:19:00+00:00",
+   "updated": "2026-12-02T04:19:00+00:00",
+   "matched": "Pladis named in headline or opening paragraphs; topic keywords found"
+  },
+  {
+   "id": "4122920171",
+   "title": "Pladis expands McVitie’s portfolio into Easter eggs and seasonal confectionery",
+   "companies": [
+    "Pladis"
+   ],
+   "categories": [
+    "Business & Commercial"
+   ],
+   "materials": [],
+   "summary": [
+    "Global snacking company Pladis has expanded its seasonal confectionery offerings with the launch of McVitie’s milk chocolate loaded biscuit Easter eggs and single-serve treats. The new range includes the McVitie’s Digestives Milk Chocolate Loaded Egg and the McVitie’s Hobnobs Milk Chocolate Loaded Egg. Both products combine smooth milk chocolate with crunchy golden-baked biscuit pieces and are packaged with a two-pack of classic biscuits.",
+    "The seasonal expansion also features smaller single-serve items, including the McVitie’s Jaffa Gnome Milk Chocolate Treat and the McVitie’s Easter Penguin Milk Chocolate Treat. The Jaffa Gnome product features a milk chocolate shell filled with a tangy orange-flavoured centre and butter crumble biscuit pieces, while the Easter Penguin treat contains milk chocolate packed with chocolatey cream filling and Penguin biscuit pieces.",
+    "According to Emma Johnson, brand manager for seasonal confectionery at Pladis UK&I, the range aims to bring McVitie’s biscuit texture and flavour to the Easter aisle. The complete lineup will roll out across UK grocery, wholesale, and convenience retailers beginning in January 2027, with the loaded eggs priced at an RRP of £13 each and the single-serve treats priced at an RRP of £1 each."
+   ],
+   "sources": [
+    {
+     "name": "Retail Times",
+     "url": "https://retailtimes.co.uk/mcvities-moves-into-easter-eggs-for-the-first-time/",
+     "date": "2026-12-02T03:11:00+00:00"
+    }
+   ],
+   "image": "https://retailtimes.co.uk/wp-content/uploads/2026/12/DigestivesEgg.jpg",
+   "first_seen": "2026-12-02T03:11:00+00:00",
+   "updated": "2026-12-02T03:11:00+00:00",
+   "matched": "Pladis named in headline or opening paragraphs; topic keywords found"
   }
  ]
 }
