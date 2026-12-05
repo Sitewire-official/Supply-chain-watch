@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T07:05:03.671263+00:00",
+ "updated": "2026-12-05T06:58:51.622082+00:00",
  "stories": [
   {
    "id": "8849709829",
@@ -218,18 +218,24 @@
    "summary": [
     "Pladis, the owner of biscuit brand McVitie’s, saw its profits tumble during a year described as having tested every part of the food industry.",
     "The available text consists primarily of website metadata and code from the Yorkshire Post, offering minimal detailed coverage beyond the article's headline.",
-    "No further financial details, operational metrics, or executive statements are included in the provided text."
+    "No further financial details, operational metrics, or executive statements are included in the provided text.",
+    "Update, 17 Sep: McVitie’s owner Pladis reported that its profits tumbled during a challenging financial year."
    ],
    "sources": [
     {
      "name": "The Yorkshire Post",
      "url": "https://www.yorkshirepost.co.uk/business/pladis-mcvities-owner-sees-profits-tumble-in-year-which-tested-every-part-of-the-food-industry-9077783",
      "date": "2026-09-17T03:11:00+00:00"
+    },
+    {
+     "name": "MSN",
+     "url": "https://www.msn.com/en-gb/money/general/pladis-mcvitie-s-owner-sees-profits-tumble-in-year-which-tested-every-part-of-the-food-industry/ar-AA2crWf9",
+     "date": "2026-09-17T08:54:00+00:00"
     }
    ],
    "image": "https://www.yorkshirepost.co.uk/webimg/b25lY21zOmM0MjljMjRhLWU0MTQtNDlkMC1hMzhmLWZiMDJiYjlkMzk1ODo3NmIxNTdkYi0yYjZmLTRlZDAtYWZkZi0yMDNmYTlmMjljMGE=.jpg?width=1200&amp;auto=webp&amp;quality=75&amp;crop=3:2,smart&amp;trim=",
    "first_seen": "2026-09-17T03:11:00+00:00",
-   "updated": "2026-09-17T03:11:00+00:00",
+   "updated": "2026-09-17T08:54:00+00:00",
    "matched": "Pladis named in headline or opening paragraphs; topic keywords found"
   },
   {
@@ -818,6 +824,88 @@
    "first_seen": "2026-12-02T03:11:00+00:00",
    "updated": "2026-12-02T03:11:00+00:00",
    "matched": "Pladis named in headline or opening paragraphs; topic keywords found"
+  },
+  {
+   "id": "3892463638",
+   "title": "Pladis Recalls McVitie's Penguin Snack Crackers in the UK Over Unlabelled Milk Allergen",
+   "companies": [
+    "Pladis"
+   ],
+   "categories": [
+    "Business & Commercial"
+   ],
+   "materials": [],
+   "summary": [
+    "Pladis has issued an urgent recall in the UK for two McVitie’s Penguin savoury snack items due to a potential health risk involving an unlabelled allergen. The recall affects batches of McVitie’s Penguin Bites Lightly Salted Flavour Baked Snack Crackers and Penguin Bites Salt & Vinegar Flavour Baked Snack Crackers with best before dates up to and including May 15, 2027.",
+    "According to Pladis, a small number of Penguin Lightly Salted packaging units may contain Penguin Cheese baked snack crackers, which include milk as an ingredient. Because milk is not declared on the Lightly Salted product packaging, the affected items pose a risk to consumers with a milk allergy or intolerance. The firm noted that no other products in the Penguin lineup were impacted by the packaging mix-up.",
+    "Shoppers with an allergy or intolerance to milk are urged not to consume the products and to return them to stores for a full refund, available with or without a receipt, or to reach out to the Pladis Consumer Care team. Pladis stated that it is investigating the incident and implementing measures to prevent future mispacking events, while the Food Standards Authority advised the manufacturer to notify relevant allergy support groups and issue point-of-sale notices."
+   ],
+   "sources": [
+    {
+     "name": "The Sun",
+     "url": "https://www.thesun.co.uk/news/41266897/mcvities-penguin-recalled-uk-supermarkets-health-hazard/",
+     "date": "2026-12-04T08:14:00+00:00"
+    }
+   ],
+   "image": "https://www.thesun.co.uk/wp-content/uploads/2026/11/young-woman-shopping-body-care-1125743165.jpg?quality=90&#038;strip=all&#038;w=1920&#038;h=1080&#038;crop=1",
+   "first_seen": "2026-12-04T08:14:00+00:00",
+   "updated": "2026-12-04T08:14:00+00:00",
+   "matched": "Pladis named in headline or opening paragraphs; topic keywords found"
+  },
+  {
+   "id": "8040133892",
+   "title": "Reckitt Benckiser Group Shares Slip as Market Focuses on Margins, Supply Constraints, and Portfolio Moves",
+   "companies": [
+    "Reckitt"
+   ],
+   "categories": [
+    "Business & Commercial",
+    "Economic"
+   ],
+   "materials": [],
+   "summary": [
+    "Reckitt Benckiser Group (LSE:RKT) shares recently traded lower in London, even as the broader market held near record levels. With no new trading announcements behind the move, market attention remains on the consumer goods group's gross margins, volume trends, cost management, and recent strategic disclosures.",
+    "In mid-November, Reckitt held a shareholder seminar focusing on North America as a primary long-term growth driver. The region was a weak spot in the third quarter, where like-for-like revenue fell due to temporary manufacturing constraints affecting Lysol supply, despite strong underlying consumer demand. Consequently, Reckitt adjusted its full-year like-for-like revenue guidance for Core Reckitt to account for the North American disruption and reduced demand in China's vitamins, minerals, and supplements sector, even as emerging markets performed strongly and Europe returned to growth.",
+    "Reckitt has continued steps to simplify its business around core brands like Dettol, Finish, and Durex, including completing the sale of its Russian hygiene business and executing share capital returns through November. Investors and analysts are looking ahead to full-year results for updates on Lysol supply normalization, North American recovery, margin trends, input costs, and demand conditions in China."
+   ],
+   "sources": [
+    {
+     "name": "Kalkine Media",
+     "url": "https://kalkinemedia.com/uk/stocks/consumer/why-has-reckitt-benckiser-group-lserkt-slipped-back-this-week",
+     "date": "2026-12-04T03:42:00+00:00"
+    }
+   ],
+   "image": "https://kalkinemedia.com/storage/uploads/original/shutterstock_2116844222_12_04_2026_11_42_52_536324.jpg",
+   "first_seen": "2026-12-04T03:42:00+00:00",
+   "updated": "2026-12-04T03:42:00+00:00",
+   "matched": "Reckitt named in headline or opening paragraphs; topic keywords found"
+  },
+  {
+   "id": "3137590562",
+   "title": "Reckitt Marks Fifth Year of Partnership with Hornbill Festival in Nagaland",
+   "companies": [
+    "Reckitt"
+   ],
+   "categories": [
+    "ESG"
+   ],
+   "materials": [],
+   "summary": [
+    "Reckitt has entered its fifth consecutive year of partnership with the Hornbill Festival at Kisama in Nagaland, focusing on community health, youth leadership, and hygiene awareness. At the 27th edition of the festival, the company showcased two of its flagship social impact initiatives: Dettol Banega Swasth India (BSI) and Durex The Birds and Bees Talk (TBBT).",
+    "A dedicated engagement space near Kisama Bamboo Hall was inaugurated by Prof. Ravi Bhatnagar, Reckitt's Director of Corporate Communications & Corporate Affairs for South Asia, MENARP & Africa, along with Vilika Peseyie and Agumbe Nring from the Directorate of Tourism. The space offered interactive activities, educational content, music, and art covering topics such as personal safety, digital well-being, hygiene, HIV prevention, consent, and inclusion.",
+    "In collaboration with the Department of Tourism, Government of Nagaland, and the Nagaland State AIDS Control Society (NSACS), Reckitt also launched 20,000 adult-only protection kits. These kits are being distributed across participating hotels, homestays, and lodges to improve health access and raise awareness around personal protection for festival visitors."
+   ],
+   "sources": [
+    {
+     "name": "The Morung Express",
+     "url": "https://www.morungexpress.com/reckitt-marks-5th-fifth-year-of-partnership-with-hornbill-festival",
+     "date": "2026-12-02T07:56:00+00:00"
+    }
+   ],
+   "image": "https://www.morungexpress.com/uploads/2026/12/69558086_1796226963_reckitt.webp",
+   "first_seen": "2026-12-02T07:56:00+00:00",
+   "updated": "2026-12-02T07:56:00+00:00",
+   "matched": "Reckitt named in headline or opening paragraphs; topic keywords found"
   }
  ]
 }
