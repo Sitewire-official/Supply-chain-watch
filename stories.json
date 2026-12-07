@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T06:58:06.936886+00:00",
+ "updated": "2026-12-07T07:21:54.690346+00:00",
  "stories": [
   {
    "id": "8849709829",
@@ -168,40 +168,6 @@
    "image": "https://www.confectioneryproduction.com/wp-content/uploads/pladis-3.jpg",
    "first_seen": "2026-11-16T01:51:00+00:00",
    "updated": "2026-11-16T01:51:00+00:00",
-   "matched": "Pladis named in headline or opening paragraphs; topic keywords found"
-  },
-  {
-   "id": "8655600907",
-   "title": "Pladis Expands China Market Presence with McVitie’s Flipz Pretzels Launch",
-   "companies": [
-    "Pladis"
-   ],
-   "categories": [
-    "Business & Commercial",
-    "Economic"
-   ],
-   "materials": [],
-   "summary": [
-    "London-based snack manufacturer Pladis has launched McVitie's-branded Flipz pretzels in China as part of a strategy to expand its portfolio beyond biscuits and chocolate. The company identified China as one of its largest long-term growth opportunities for McVitie's as it aims to scale the brand into a £1bn ($1.35bn) global entity.",
-    "Chief Commercial Officer David Murray stated that the brand's future growth will rely on expanding into broader snacking categories and introducing new product formats to reach new consumers. Pladis currently sells Godiva chocolate and McVitie's biscuits in China, following a market diversification model similar to its deployments in Saudi Arabia and Egypt with products like McVitie's Joy.",
-    "A spokesperson for Pladis confirmed a multi-million-pound investment to support the brand's development in China, focusing on manufacturing, distribution, product development, e-commerce, and brand-building. The pretzel products debuted in August, though Pladis declined to share sales forecasts or current revenue figures.",
-    "Update, 07 Sep: Pladis has launched McVitie's-branded Flipz pretzels in China, marking an expansion beyond its existing biscuit and chocolate offerings in the country. The company identified China as a major long-term growth opportunity for McVitie's as it seeks to develop it into a £1bn ($1.35bn) global brand. Pladis is supporting the entry with a multi-million-pound investment spanning product development, manufacturing, distribution, e-commerce, and brand-building."
-   ],
-   "sources": [
-    {
-     "name": "Yahoo Finance",
-     "url": "https://finance.yahoo.com/small-business/articles/pladis-ramps-china-ambitions-mcvitie-102742719.html",
-     "date": "2026-09-08T03:28:00+00:00"
-    },
-    {
-     "name": "Just-Food",
-     "url": "https://www.just-food.com/news/pladis-china-flipz-pretzels-launch/",
-     "date": "2026-09-07T17:00:00+00:00"
-    }
-   ],
-   "image": "https://s.yimg.com/lo/mysterio/api/e380f1d0ad3be41d475c8c751fb1608fc68177848bbc9a643d3d6f86f8b0074e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fjust_food_692%2F655f46f4a7bb41b60d12287c978e1b64.jpg",
-   "first_seen": "2026-09-08T03:28:00+00:00",
-   "updated": "2026-09-08T03:28:00+00:00",
    "matched": "Pladis named in headline or opening paragraphs; topic keywords found"
   },
   {
@@ -905,6 +871,34 @@
    "image": "https://www.morungexpress.com/uploads/2026/12/69558086_1796226963_reckitt.webp",
    "first_seen": "2026-12-02T07:56:00+00:00",
    "updated": "2026-12-02T07:56:00+00:00",
+   "matched": "Reckitt named in headline or opening paragraphs; topic keywords found"
+  },
+  {
+   "id": "3921620145",
+   "title": "Reckitt trims sales outlook and reveals price hikes amid Iran war cost pressures",
+   "companies": [
+    "Reckitt"
+   ],
+   "categories": [
+    "Business & Commercial",
+    "Economic"
+   ],
+   "materials": [],
+   "summary": [
+    "Household goods manufacturer Reckitt Benckiser has lowered its annual like-for-like sales growth guidance for its core business to between 3.5% and 4.5%, down from its previous target of 4% to 5%. The group adjusted its outlook following a sales decline in North America caused by manufacturing disruptions for its Lysol cleaning products, alongside rising cost pressures linked to the conflict involving Iran. Overall like-for-like sales across the core business lifted 3.3%, excluding Mead Johnson Nutrition and the disposal of its Essential Home business.",
+    "To offset inflation caused by the Middle East conflict, Reckitt implemented selective price increases of 4% across Europe during the third quarter ending September 30. This pricing action enabled the Europe, Australia, and New Zealand division to report a 0.8% rise in third-quarter like-for-like sales, despite a 3.2% fall in sales volumes. Reckitt reported that subdued consumer confidence led cost-conscious shoppers to discount rivals, which affected sales volumes, particularly within its germ protection products.",
+    "In North America, third-quarter sales fell 1.3% due to temporary production constraints that limited supply despite strong consumer demand for Lysol. Chief Executive Kris Licht and market analyst Chris Beauchamp both indicated expectations for the North American division and Lysol to rebound in the fourth quarter once manufacturing issues are resolved. Following the announcement, Reckitt's shares fell 6% in morning trading."
+   ],
+   "sources": [
+    {
+     "name": "Kent Online",
+     "url": "https://www.kentonline.co.uk/news/national/reckitt-trims-sales-outlook-and-reveals-price-hikes-amid-iran-war-cost-pressures-173487/",
+     "date": "2026-10-27T01:12:00+00:00"
+    }
+   ],
+   "image": "https://www.kentonline.co.uk/_media/img/AEJNCCXD83ZA2V437W5L.jpg",
+   "first_seen": "2026-10-27T01:12:00+00:00",
+   "updated": "2026-10-27T01:12:00+00:00",
    "matched": "Reckitt named in headline or opening paragraphs; topic keywords found"
   }
  ]
