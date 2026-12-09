@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T07:04:35.842636+00:00",
+ "updated": "2026-12-09T07:35:03.807662+00:00",
  "stories": [
   {
    "id": "8849709829",
@@ -928,6 +928,61 @@
    "first_seen": "2026-12-07T00:06:00+00:00",
    "updated": "2026-12-07T00:06:00+00:00",
    "matched": "Pladis named in the article body (not the opening); confirmed by AI relevance check; topic keywords found"
+  },
+  {
+   "id": "6556873295",
+   "title": "Pladis recalls McVitie’s Penguin Bites snack crackers due to undeclared milk allergen",
+   "companies": [
+    "Pladis"
+   ],
+   "categories": [
+    "Business & Commercial"
+   ],
+   "materials": [],
+   "summary": [
+    "Pladis, the owner of McVitie’s, has initiated a product recall for two varieties of Penguin Bites snack products due to an undeclared milk allergen caused by a packing mix-up. The recall applies to all 125g packs of McVitie’s Penguin Bites Lightly Salted Flavour Baked Snack Crackers and Penguin Bites Salt & Vinegar Flavour Baked Snack Crackers carrying best-before dates up to and including 15 May 2027.",
+    "According to Pladis, a small number of Penguin Lightly Salted packs were inadvertently filled with Penguin Cheese baked snack crackers, which contain milk. Because milk is not declared on the packaging for the Lightly Salted product, the affected items pose a potential health risk to consumers with an allergy or intolerance to milk or milk constituents.",
+    "The company stated that it is recalling both flavours as a precautionary measure, noting that no other Penguin products are affected. Pladis confirmed it is conducting an investigation and taking action to prevent future packing errors. Affected customers have been advised not to consume the products and to return them to the store of purchase for a full refund without requiring a receipt."
+   ],
+   "sources": [
+    {
+     "name": "Food Manufacture",
+     "url": "https://www.foodmanufacture.co.uk/Article/2026/12/07/mcvities-penguin-bites-recalled-over-allergen-concerns/",
+     "date": "2026-12-07T05:16:00+00:00"
+    }
+   ],
+   "image": "https://www.foodmanufacture.co.uk/resizer/v2/6LX2MKJSKFESXGNETPW2F5IJPQ.jpg?auth=a5020e94a00ab29e6e4868a8de4c5feb8cd376131f4da9047ef272ac9801ce0f&amp;width=1200&amp;height=630&amp;smart=true",
+   "first_seen": "2026-12-07T05:16:00+00:00",
+   "updated": "2026-12-07T05:16:00+00:00",
+   "matched": "Pladis named in headline or opening paragraphs; topic keywords found"
+  },
+  {
+   "id": "6683493844",
+   "title": "Reckitt Shares Drop After Lysol Shortage Prompts Guidance Trim",
+   "companies": [
+    "Reckitt"
+   ],
+   "categories": [
+    "Business & Commercial",
+    "Economic"
+   ],
+   "materials": [],
+   "summary": [
+    "Reckitt experienced a decline in its share price following a guidance trim prompted by a Lysol shortage.",
+    "The company reported that its like-for-like net revenue in North America fell by 1.3%.",
+    "Despite the decline, Reckitt stated that it anticipates a rebound in both Lysol and its North American operations in the fourth quarter."
+   ],
+   "sources": [
+    {
+     "name": "The Wall Street Journal",
+     "url": "https://www.wsj.com/business/earnings/reckitt-cuts-outlook-after-lysol-issues-stunt-north-america-sales-62ae527d",
+     "date": "2026-10-27T04:44:00+00:00"
+    }
+   ],
+   "image": null,
+   "first_seen": "2026-10-27T04:44:00+00:00",
+   "updated": "2026-10-27T04:44:00+00:00",
+   "matched": "Reckitt named in headline or opening paragraphs; topic keywords found"
   }
  ]
 }
