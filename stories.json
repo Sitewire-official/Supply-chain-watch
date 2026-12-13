@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T07:17:40.246136+00:00",
+ "updated": "2026-12-13T07:47:59.460157+00:00",
  "stories": [
   {
    "id": "8849709829",
@@ -893,18 +893,24 @@
    "summary": [
     "Household goods manufacturer Reckitt Benckiser has lowered its annual like-for-like sales growth guidance for its core business to between 3.5% and 4.5%, down from its previous target of 4% to 5%. The group adjusted its outlook following a sales decline in North America caused by manufacturing disruptions for its Lysol cleaning products, alongside rising cost pressures linked to the conflict involving Iran. Overall like-for-like sales across the core business lifted 3.3%, excluding Mead Johnson Nutrition and the disposal of its Essential Home business.",
     "To offset inflation caused by the Middle East conflict, Reckitt implemented selective price increases of 4% across Europe during the third quarter ending September 30. This pricing action enabled the Europe, Australia, and New Zealand division to report a 0.8% rise in third-quarter like-for-like sales, despite a 3.2% fall in sales volumes. Reckitt reported that subdued consumer confidence led cost-conscious shoppers to discount rivals, which affected sales volumes, particularly within its germ protection products.",
-    "In North America, third-quarter sales fell 1.3% due to temporary production constraints that limited supply despite strong consumer demand for Lysol. Chief Executive Kris Licht and market analyst Chris Beauchamp both indicated expectations for the North American division and Lysol to rebound in the fourth quarter once manufacturing issues are resolved. Following the announcement, Reckitt's shares fell 6% in morning trading."
+    "In North America, third-quarter sales fell 1.3% due to temporary production constraints that limited supply despite strong consumer demand for Lysol. Chief Executive Kris Licht and market analyst Chris Beauchamp both indicated expectations for the North American division and Lysol to rebound in the fourth quarter once manufacturing issues are resolved. Following the announcement, Reckitt's shares fell 6% in morning trading.",
+    "Update, 27 Oct: Household goods giant Reckitt Benckiser has trimmed its annual sales outlook and enacted selective price increases in response to rising costs associated with the Iran war. The London-listed group adjusted its core business like-for-like annual revenue growth guidance to between 3.5% and 4.5%, down from its previous forecast of 4% to 5%. Across Europe, prices were raised by 4% in the three months to September 30 to offset Middle East conflict-driven inflation."
    ],
    "sources": [
     {
      "name": "Kent Online",
      "url": "https://www.kentonline.co.uk/news/national/reckitt-trims-sales-outlook-and-reveals-price-hikes-amid-iran-war-cost-pressures-173487/",
      "date": "2026-10-27T01:12:00+00:00"
+    },
+    {
+     "name": "The Irish News",
+     "url": "https://www.irishnews.com/news/uk/reckitt-trims-sales-outlook-and-reveals-price-hikes-amid-iran-war-cost-pressures-MJJ7GJGHXVPWNMGRP5WJY7HQYY/",
+     "date": "2026-10-27T01:25:00+00:00"
     }
    ],
    "image": "https://www.kentonline.co.uk/_media/img/AEJNCCXD83ZA2V437W5L.jpg",
    "first_seen": "2026-10-27T01:12:00+00:00",
-   "updated": "2026-10-27T01:12:00+00:00",
+   "updated": "2026-10-27T01:25:00+00:00",
    "matched": "Reckitt named in headline or opening paragraphs; topic keywords found"
   },
   {
@@ -1016,6 +1022,34 @@
    "image": null,
    "first_seen": "2026-11-07T04:07:00+00:00",
    "updated": "2026-11-07T04:07:00+00:00",
+   "matched": "Reckitt named in headline or opening paragraphs; topic keywords found"
+  },
+  {
+   "id": "7411742721",
+   "title": "Reckitt Lowers Sales Outlook and Implements Price Hikes Amid Manufacturing Issues",
+   "companies": [
+    "Reckitt"
+   ],
+   "categories": [
+    "Business & Commercial",
+    "Economic"
+   ],
+   "materials": [],
+   "summary": [
+    "Household goods company Reckitt Benckiser has lowered its annual sales growth guidance following performance setbacks in North America and rising costs linked to conflict in the Middle East. The group now projects core business like-for-like revenue growth of 3.5% to 4.5% for the year, down from its earlier forecast of 4% to 5%. Overall core like-for-like sales rose 3.3% during the third quarter, excluding Mead Johnson Nutrition and the divested Essential Home division.",
+    "The decline in North America, where third-quarter sales fell 1.3%, was primarily driven by temporary manufacturing constraints that restricted the supply of Lysol cleaning products. Chief Executive Kris Licht highlighted that while consumer demand for Lysol remained robust, limited production capacity prevented the firm from fully satisfying orders. Reckitt expects North American trading and Lysol sales to recover in the fourth quarter once manufacturing bottlenecks are resolved.",
+    "In response to inflationary pressures, Reckitt introduced selective price increases averaging 4% across Europe during the three months ending September 30. Although volume sales declined 3.2% due to budget-conscious shoppers shifting to discount retailers, the Europe, Australia, and New Zealand region posted a 0.8% rise in like-for-like sales. Following the guidance revision and Q3 update, Reckitt shares dropped 6% in morning trading."
+   ],
+   "sources": [
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/business/london-iran-north-america-shares-europe-b3073938.html",
+     "date": "2026-10-27T01:25:00+00:00"
+    }
+   ],
+   "image": "https://static.independent.co.uk/2026/10/27/08/563a7413eac8579e986d3dcbcdcd64c5Y29udGVudHNlYXJjaGFwaSwxNzkzMTc0NjIy-2.9625744.jpg?width=1200&height=800&crop=1200:800",
+   "first_seen": "2026-10-27T01:25:00+00:00",
+   "updated": "2026-10-27T01:25:00+00:00",
    "matched": "Reckitt named in headline or opening paragraphs; topic keywords found"
   }
  ]
