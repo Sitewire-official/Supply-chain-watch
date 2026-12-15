@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T07:47:59.460157+00:00",
+ "updated": "2026-12-15T00:40:59.245892+00:00",
  "stories": [
   {
    "id": "8849709829",
@@ -1050,6 +1050,34 @@
    "image": "https://static.independent.co.uk/2026/10/27/08/563a7413eac8579e986d3dcbcdcd64c5Y29udGVudHNlYXJjaGFwaSwxNzkzMTc0NjIy-2.9625744.jpg?width=1200&height=800&crop=1200:800",
    "first_seen": "2026-10-27T01:25:00+00:00",
    "updated": "2026-10-27T01:25:00+00:00",
+   "matched": "Reckitt named in headline or opening paragraphs; topic keywords found"
+  },
+  {
+   "id": "4102483547",
+   "title": "Reckitt Completes First Tranche of 2026 Share Buyback Programme",
+   "companies": [
+    "Reckitt"
+   ],
+   "categories": [
+    "Business & Commercial",
+    "Economic"
+   ],
+   "materials": [],
+   "summary": [
+    "Reckitt Benckiser Group plc has confirmed the successful completion of the first tranche of its 2026 share buyback programme. The initial tranche comprised up to £150 million of the overall £500 million share buyback programme that was originally announced on 29 July 2026.",
+    "Between 5 August 2026 and 11 December 2026, the company purchased 2,580,313 ordinary shares of 10 5/12p each under the first tranche. The ordinary shares were bought at an average price of £52.83 per share and are being held in treasury.",
+    "Reckitt stated that additional tranches under the share buyback programme will be announced in due course as appropriate. The company clarified that the announcement does not constitute an offer or a solicitation of an offer for securities in any jurisdiction."
+   ],
+   "sources": [
+    {
+     "name": "FT Markets",
+     "url": "https://markets.ft.com/data/announce/detail?dockey=1323-6418624-0C42R3NJDPPJF1ICNUNDQPDONQ",
+     "date": "2026-12-13T23:05:00+00:00"
+    }
+   ],
+   "image": null,
+   "first_seen": "2026-12-13T23:05:00+00:00",
+   "updated": "2026-12-13T23:05:00+00:00",
    "matched": "Reckitt named in headline or opening paragraphs; topic keywords found"
   }
  ]
