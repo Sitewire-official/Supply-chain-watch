@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T16:44:49.607699+00:00",
+ "updated": "2026-12-17T12:27:20.635941+00:00",
  "stories": [
   {
    "id": "8849709829",
@@ -987,6 +987,64 @@
    "first_seen": "2026-12-13T23:05:00+00:00",
    "updated": "2026-12-13T23:05:00+00:00",
    "matched": "Reckitt named in headline or opening paragraphs; topic keywords found"
+  },
+  {
+   "id": "3079495908",
+   "title": "Pladis launches global food-tech challenge for healthier, sustainable snacks",
+   "companies": [
+    "Pladis"
+   ],
+   "categories": [
+    "Business & Commercial",
+    "Sustainability",
+    "ESG"
+   ],
+   "materials": [],
+   "summary": [
+    "Pladis, the manufacturer of brands including McVitie’s, Godiva, and Flipz, has launched a global food-tech challenge aimed at developing healthier and more sustainable snacks. The British multinational is seeking to partner with start-ups to improve nutrition and rethink traditional ingredients without sacrificing product flavor, texture, or overall indulgence.",
+    "The initiative addresses growing pressures on the global snacking sector driven by shifting consumer expectations, environmental concerns, advances in nutrition science, gut health, and GLP-1s. Tim Ingmire, VP of global innovation and technology at Pladis, highlighted the need for innovations that retain consumer enjoyment while successfully updating product profiles.",
+    "To overcome technical hurdles associated with reducing fat, salt, sugar, or additives—such as altered mouthfeel, structure, sweetness, and shelf life—Pladis is looking into solutions involving sensory science, natural additive alternatives, enzymatic processing, and fermentation.",
+    "Up to 12 selected start-ups will gain access to technical expertise from Pladis. Applications for the food-tech challenge remain open until January 15, 2027, with the potential to establish six pilot partnerships."
+   ],
+   "sources": [
+    {
+     "name": "Confectionery News",
+     "url": "https://www.confectionerynews.com/Article/2026/12/16/pladis-launches-global-food-tech-challenge-for-healthier-sustainable-snacks/",
+     "date": "2026-12-16T06:58:00+00:00"
+    }
+   ],
+   "image": "https://www.confectionerynews.com/resizer/v2/PCD6RR4OCNEIXIYCYZX6YCBGYQ.jpg?auth=0a90ab734e37ea6308158d00f4b654774b57807b251a2592b5501cf602e67ecc&amp;width=1200&amp;height=630&amp;smart=true",
+   "first_seen": "2026-12-16T06:58:00+00:00",
+   "updated": "2026-12-16T06:58:00+00:00",
+   "matched": "Pladis named in headline or opening paragraphs; topic keywords found"
+  },
+  {
+   "id": "4975512691",
+   "title": "Carlisle Carr’s cracker factory starts Christmas production",
+   "companies": [
+    "Pladis"
+   ],
+   "categories": [
+    "Business & Commercial",
+    "Economic"
+   ],
+   "materials": [],
+   "summary": [
+    "The pladis factory in Carlisle, home to Carr’s crackers, has commenced production preparations for the holiday period. Christmas is a vital sales window for the facility, with over one-third of its annual cracker assortment sales occurring during the season. To satisfy global demand, festive manufacturing at the site starts as early as May for export markets before shifting focus to the UK trade later in the year, with 39 percent of cracker sales concentrated in the three-week period leading up to Christmas and New Year.",
+    "Employing approximately 1,000 people, the Carlisle site represents the largest manufacturing plant in the pladis network. Operations at the facility encompass roles across production, engineering, research and development, packaging, and technical operations. The bakery's history dates back to 1831 when it was founded by JD Carr, and it currently produces items including Table Water, Krackerwheat, and specialty Christmas assortments.",
+    "Beyond seasonal production, the factory maintains ongoing workforce initiatives and site traditions. Pladis recruits at least one to two young engineering apprentices each year to support skill development alongside its long-standing workforce. The site also marked its annual tradition of illuminating its Christmas lights on December 1, featuring a local church brass band and long-serving staff member John Cheshire turning on the display."
+   ],
+   "sources": [
+    {
+     "name": "News & Star",
+     "url": "https://www.newsandstar.co.uk/news/26824142.carlisle-carrs-cracker-factory-starts-christmas-production/",
+     "date": "2026-12-16T20:59:00+00:00"
+    }
+   ],
+   "image": "https://www.newsandstar.co.uk/resources/images/21854009.jpg?type=og-image",
+   "first_seen": "2026-12-16T20:59:00+00:00",
+   "updated": "2026-12-16T20:59:00+00:00",
+   "matched": "Pladis named in headline or opening paragraphs; topic keywords found"
   }
  ]
 }
