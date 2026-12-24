@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T13:10:41.029145+00:00",
+ "updated": "2026-12-24T13:18:45.927722+00:00",
  "stories": [
   {
    "id": "8849709829",
@@ -360,24 +360,37 @@
     "Reckitt"
    ],
    "categories": [
-    "Business & Commercial"
+    "Business & Commercial",
+    "Economic"
    ],
    "materials": [],
    "summary": [
     "Reckitt Benckiser Group has delivered a 23.2% return over the past three years, bringing its share price to approximately £57.78. This historical return has raised questions regarding whether the company's current market price aligns with its underlying cash generation profile.",
     "The business model depends heavily on converting sales from its branded household and consumer health categories into reliable free cash flow. This cash generation capability is central to evaluating the company's intrinsic value under a Discounted Cash Flow (DCF) model.",
-    "In addition to cash flow metrics, Reckitt Benckiser Group holds a price-to-earnings (P/E) ratio of 12.7x. Investors and market observers evaluate whether these earnings and cash flow indicators fairly justify the stock's valuation."
+    "In addition to cash flow metrics, Reckitt Benckiser Group holds a price-to-earnings (P/E) ratio of 12.7x. Investors and market observers evaluate whether these earnings and cash flow indicators fairly justify the stock's valuation.",
+    "Update, 18 Dec: Reckitt Benckiser Group's share price currently sits around £54.26 following a short-term decline, though the stock remains up 13.2% over a three-year period. A Discounted Cash Flow (DCF) valuation model suggests the stock may be substantially undervalued relative to its cash-generating potential, with estimates indicating it could be up to 35% below its intrinsic value.",
+    "Update, 18 Dec: Reckitt Benckiser Group has experienced a short-term decline in its share price, currently trading around £54.26 per share. Despite the recent drop, the company's stock remains up by 13.2% over a three-year period, focusing attention on whether the current market price reflects the company's ongoing cash generation capabilities."
    ],
    "sources": [
     {
      "name": "Yahoo Finance",
      "url": "https://finance.yahoo.com/markets/stocks/articles/reckitt-lse-rkt-stock-may-211342398.html",
      "date": "2026-11-16T13:12:00+00:00"
+    },
+    {
+     "name": "Yahoo Finance UK",
+     "url": "https://uk.finance.yahoo.com/news/reckitt-lse-rkt-stock-may-211104750.html",
+     "date": "2026-12-18T08:11:00+00:00"
+    },
+    {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/reckitt-lse-rkt-stock-may-211104750.html",
+     "date": "2026-12-18T13:12:00+00:00"
     }
    ],
    "image": "https://s.yimg.com/lo/mysterio/api/85e1e6b2349d9da171fb876541b671b7be5ec5eba232577fffebd1dd343da755/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2F6dd82f9f28ca8f6190c04e463dfc3490.jpg",
    "first_seen": "2026-11-16T13:12:00+00:00",
-   "updated": "2026-11-16T13:12:00+00:00",
+   "updated": "2026-12-18T13:12:00+00:00",
    "matched": "Reckitt named in headline or opening paragraphs; topic keywords found"
   },
   {
@@ -1072,6 +1085,342 @@
    "image": null,
    "first_seen": "2026-12-18T02:00:00+00:00",
    "updated": "2026-12-18T02:00:00+00:00",
+   "matched": "Reckitt named in headline or opening paragraphs; topic keywords found"
+  },
+  {
+   "id": "7331178185",
+   "title": "Reckitt Cuts Annual Sales View Again on Weak China",
+   "companies": [
+    "Reckitt"
+   ],
+   "categories": [
+    "Business & Commercial",
+    "Economic"
+   ],
+   "materials": [],
+   "summary": [
+    "Reckitt, the manufacturer of Dettol, Durex, and Lysol, has lowered its annual sales forecast for the second time in two months. The company now expects like-for-like sales in its core business to grow between 3% and 3.5% in 2026, down from an earlier reduced projection of 3.5% to 4.5% set in October. Shares for the company dropped 7% in early trading following the news.",
+    "The forecast reduction is primarily attributed to mounting troubles in China, where like-for-like sales in the fourth quarter are expected to decline in the mid-teens. Reckitt cited significant incremental restrictions on marketing material across social e-commerce channels as a key cause for the weak performance, alongside slowing sales of vitamins and supplements that it blamed on false claims made by smaller local competitors.",
+    "The setback in China compounds existing pressures on the company, which previously included manufacturing constraints in North America and a tough consumer environment that led to the earlier October downgrade. Reckitt noted that it has reacted quickly to adapt its content in China, leading to near-term improvements in consumer reach that it expects to persist into the first half of 2027.",
+    "Despite the sales forecast cut, Reckitt affirmed its overall profit and margin expectations for the year. For the fourth quarter, the company expects low-single-digit like-for-like net revenue growth in emerging markets, while sales in both Europe and North America are also projected to rise."
+   ],
+   "sources": [
+    {
+     "name": "RTÉ Ireland",
+     "url": "https://www.rte.ie/news/business/2026/1222/1603742-reckitt-cuts-annual-sales-view-again-on-weak-china/",
+     "date": "2026-12-22T03:10:00+00:00"
+    }
+   ],
+   "image": "https://www.rte.ie/images/0016ae38-1600.jpg",
+   "first_seen": "2026-12-22T03:10:00+00:00",
+   "updated": "2026-12-22T03:10:00+00:00",
+   "matched": "Reckitt named in headline or opening paragraphs; topic keywords found"
+  },
+  {
+   "id": "2300682354",
+   "title": "Reckitt Shares Drop 7.7% Following Second Sales Growth Forecast Cut in Two Months",
+   "companies": [
+    "Reckitt"
+   ],
+   "categories": [
+    "Business & Commercial",
+    "Economic"
+   ],
+   "materials": [],
+   "summary": [
+    "On Tuesday, 22 December 2026, the FTSE 100 rose 0.45% to close at 10,802.32, supported by gains in major energy stocks. However, Reckitt Benckiser emerged as the worst performer on the index, with its shares sinking 7.7% to close at 5,042p following a revision to its financial outlook.",
+    "Reckitt, the maker of brands such as Dettol, Durex, and Nurofen, lowered its forecast for core like-for-like sales growth in 2026 to between 3.0% and 3.5%, down from its prior estimate of 3.5% to 4.5%. The company cited weaker trading performance in China during the fourth quarter as the reason for the adjustment. This marked Reckitt's second sales forecast reduction within a two-month timeframe.",
+    "The repeated downward revision weighed on market sentiment due to expectations of stability typically associated with household goods manufacturers. Commenting on the decline, JPMorgan analyst Celine Pannuti indicated that although the market reaction appeared severe, the company's share valuation is unlikely to rebound until its underlying trading performance recovers.",
+    "The wider London market presented a mixed picture, as the FTSE 250 fell 0.1% and the AIM All-Share dropped 2.7%. Official data also showed that third-quarter UK economic growth was revised down to 0.6% from a previous estimate of 0.7%, alongside public borrowing of £8.68 billion for November."
+   ],
+   "sources": [
+    {
+     "name": "BBN Times",
+     "url": "https://www.bbntimes.com/global-economy/ftse-100-gains-0-45-to-10-802-32-as-shell-climbs-and-reckitt-sinks-7-7-on-second-growth-cut",
+     "date": "2026-12-21T16:00:00+00:00"
+    }
+   ],
+   "image": "https://www.bbntimes.com/images/FTSE_100_Gains_045_to_1080232_as_Shell_Climbs_and_Reckitt_Sinks_77_on_Second_Growth_Cut.jpg",
+   "first_seen": "2026-12-21T16:00:00+00:00",
+   "updated": "2026-12-21T16:00:00+00:00",
+   "matched": "Reckitt named in headline or opening paragraphs; topic keywords found"
+  },
+  {
+   "id": "3686278133",
+   "title": "Reckitt lowers revenue guidance following sales slump in China",
+   "companies": [
+    "Reckitt"
+   ],
+   "categories": [
+    "Business & Commercial",
+    "Economic"
+   ],
+   "materials": [],
+   "summary": [
+    "Reckitt shares dropped by up to 7.5 percent after the consumer giant lowered its annual revenue forecast for the second time in two months. The company stated that slow trading in China has placed its overall sales on course to finish one percent lower than expected. According to the update, Reckitt faced false advertising campaigns by local Chinese competitors regarding the origin of its vitamin and nutrients line, alongside difficulties reaching consumers through social e-commerce channels in the region.",
+    "The maker of Lysol, Durex, and Nurofen stated that its sales in China are expected to fall to the mid-teens in the final quarter of 2026, with a return to growth projected across 2027. Meanwhile, net revenue growth is expected from its primary markets in Europe and North America. The latest forecast reduction follows an earlier share price drop in October, which occurred after delays in upgrading four production lines at a US factory disrupted Lysol supplies and incurred penalties for failing to supply retailers.",
+    "The operational and trading challenges add pressure to Chief Executive Kris Licht’s multi-year turnaround strategy, which involves focusing on primary core brands and divesting non-core assets. As part of this strategy, Reckitt agreed to sell its Essential Home portfolio, including brands such as Cillit Bang and Air Wick, to Advent International in a $4.6 billion (£3.6 billion) deal while retaining a 30 percent stake. Reckitt's stock has fallen around 18 percent year-to-date, impacted by sluggish European sales, a mild cold and flu season, and trading hurdles in China."
+   ],
+   "sources": [
+    {
+     "name": "City A.M.",
+     "url": "https://www.cityam.com/reckitt-shares-crater-after-guidance-slashed/",
+     "date": "2026-12-22T01:09:00+00:00"
+    }
+   ],
+   "image": "https://www.cityam.com/wp-content/uploads/2024/04/JD_Forever_Forward_Group__Image_Final-1-1.jpeg",
+   "first_seen": "2026-12-22T01:09:00+00:00",
+   "updated": "2026-12-22T01:09:00+00:00",
+   "matched": "Reckitt named in headline or opening paragraphs; topic keywords found"
+  },
+  {
+   "id": "7131415881",
+   "title": "Morgan Stanley downgrades Reckitt following profit warning and China growth disruptions",
+   "companies": [
+    "Reckitt"
+   ],
+   "categories": [
+    "Business & Commercial",
+    "Economic"
+   ],
+   "materials": [],
+   "summary": [
+    "Morgan Stanley has downgraded Reckitt Benckiser to Equal-weight from Overweight and reduced its price target for the company to 5,400 pence from 6,200 pence. The move followed a profit warning from Reckitt, which lowered its full-year organic sales growth guidance for its Core Reckitt business to between 3% and 3.5%. The revised guidance includes the benefit of removing a 70 basis point headwind related to Russia following a disposal.",
+    "According to Morgan Stanley analysts led by Sarah Simon, Reckitt experienced recurring disruptions in China throughout the year, specifically across the first, third, and fourth quarters. The disruptions in the first and fourth quarters stemmed from tighter restrictions placed on social commerce sales, which had previously driven strong growth. As a result, Morgan Stanley reduced its fiscal 2026 organic sales growth forecast for Core Reckitt from 3.9% to 3.1%, and cut its 2027 forecast from 4.5% to 3.9%, putting it below the company's mid-term guidance target of 4% to 5%.",
+    "Morgan Stanley also reduced its earnings per share estimates for Reckitt by 0.5% for 2026 and by 2.4% for 2027. The analysts noted that recurring problems in China have diminished near-term growth predictability, limiting potential upside catalysts for the stock in the near term. However, they stated that the overall risk-reward remains positive and that a quicker resolution to the challenges in China or accelerated growth in other emerging markets could improve investor outlook."
+   ],
+   "sources": [
+    {
+     "name": "Yahoo Finance UK",
+     "url": "https://uk.finance.yahoo.com/news/morgan-stanley-downgrades-reckitt-profit-122608624.html",
+     "date": "2026-12-22T23:26:00+00:00"
+    }
+   ],
+   "image": "https://s.yimg.com/lo/mysterio/api/150afeec82b96c8edfb05d7e98a23e7e5f1e6917dc328e2c1a7c8ecc4d4736fe/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fcv%2Fapiv2%2Fsocial%2Fimages%2Fyahoo_default_logo-1200x1200.png",
+   "first_seen": "2026-12-22T23:26:00+00:00",
+   "updated": "2026-12-22T23:26:00+00:00",
+   "matched": "Reckitt named in headline or opening paragraphs; topic keywords found"
+  },
+  {
+   "id": "5752715811",
+   "title": "Reckitt Benckiser Cuts FY26 Core Reckitt LFL Revenue Outlook",
+   "companies": [
+    "Reckitt"
+   ],
+   "categories": [
+    "Business & Commercial",
+    "Economic"
+   ],
+   "materials": [],
+   "summary": [
+    "Reckitt Benckiser Group plc, a British consumer and hygiene product manufacturer, announced in a trading update that it has lowered its fiscal 2026 like-for-like Core Reckitt net revenue growth outlook. The company now expects like-for-like net revenue growth to be between +3% and +3.5%, down from its previous forecast of 3.5% to 4.5%.",
+    "The downward revision reflects updated expectations for the Chinese market in the fourth quarter. Additionally, the revenue figures exclude the company's Russia Hygiene business following its divestment.",
+    "Despite the lowered revenue expectations, Reckitt kept its adjusted operating profit margin and earnings per share outlook unchanged. The firm continues to anticipate an adjusted operating profit margin for Core Reckitt + Mead Johnson Nutrition in the range of 24.9% to 25.6% and expects adjusted EPS to be in line with expectations. Reckitt plans to announce its full-year results on February 25, 2027, following a 0.70% gain in its stock price to close at 5,464 pence on the London Stock Exchange on Monday."
+   ],
+   "sources": [
+    {
+     "name": "RTTNews",
+     "url": "https://www.rttnews.com/3724883/reckitt-benckiser-cuts-fy26-core-reckitt-lfl-revenue-outlook.aspx",
+     "date": "2026-12-21T23:32:00+00:00"
+    }
+   ],
+   "image": "https://cdn.rttnews.com/images/v4/RTTNews-logo-512x512.png",
+   "first_seen": "2026-12-21T23:32:00+00:00",
+   "updated": "2026-12-21T23:32:00+00:00",
+   "matched": "Reckitt named in headline or opening paragraphs; topic keywords found"
+  },
+  {
+   "id": "4603610323",
+   "title": "Reckitt lowers 2026 growth target but confirms profitability outlook",
+   "companies": [
+    "Reckitt"
+   ],
+   "categories": [
+    "Business & Commercial",
+    "Economic"
+   ],
+   "materials": [],
+   "summary": [
+    "Reckitt has revised its full-year 2026 like-for-like (LFL) growth target for its Core Reckitt division to a range of +3% to +3.5%. This update lowers the company's prior expectations, which had previously projected growth between +3.5% and +4.5%."
+   ],
+   "sources": [
+    {
+     "name": "MarketScreener",
+     "url": "https://www.marketscreener.com/news/reckitt-lowers-2026-growth-target-but-confirms-profitability-outlook-ce7850d3d08df327",
+     "date": "2026-12-22T05:50:00+00:00"
+    }
+   ],
+   "image": null,
+   "first_seen": "2026-12-22T05:50:00+00:00",
+   "updated": "2026-12-22T05:50:00+00:00",
+   "matched": "Reckitt named in headline or opening paragraphs; topic keywords found"
+  },
+  {
+   "id": "7646621770",
+   "title": "Reckitt Issues Pre-Close Trading Statement Updating 2026 Net Revenue Expectations",
+   "companies": [
+    "Reckitt"
+   ],
+   "categories": [
+    "Business & Commercial",
+    "Economic"
+   ],
+   "materials": [],
+   "summary": [
+    "Reckitt Benckiser Group plc released its pre-close trading statement on 22 December 2026, updating its expected full-year 2026 like-for-like (LFL) net revenue growth while maintaining its outlook for Adjusted Operating Profit margin and Adjusted EPS. Core Reckitt full-year 2026 LFL net revenue growth is now expected to be between +3.0% and +3.5%. This revision reflects updated expectations for performance in China as well as the exclusion of a c.70 basis point headwind following the completed divestment of the Russia Hygiene business in Q4.",
+    "The company noted weakened fourth-quarter trading in China, caused by significant new restrictions on published content across its social e-commerce channels and ongoing challenges in the cross-border VMS category impacting the Move Free brand. Consequently, China LFL net revenue is expected to decline in the mid-teens in Q4 2026, resulting in high-single-digit growth for full-year 2026. Reckitt has adapted its content strategy to improve consumer reach and expects to deliver growth in China in full-year 2027.",
+    "In other regions, Reckitt reported continued revenue growth. Emerging Markets outside of China are expected to post low-single-digit LFL net revenue growth in Q4. Europe and North America will both deliver LFL net revenue growth in Q4, driven in part by higher incidence and sell-out in the seasonal OTC business, with more of the net revenue benefit expected to materialize in Q1 2027. Meanwhile, Mead Johnson Nutrition expects mid-single-digit LFL net revenue growth in Q4.",
+    "Reckitt reaffirmed its full-year 2026 Adjusted Operating Profit margin expectation for Core Reckitt plus Mead Johnson Nutrition in the range of 24.9% to 25.6%, alongside Adjusted EPS in line with expectations. The company will announce its full-year financial results for 2026 on 25 February 2027."
+   ],
+   "sources": [
+    {
+     "name": "FT Markets",
+     "url": "https://markets.ft.com/data/announce/detail?dockey=1323-6429795-5H1FSDQHMHD0TCDKOIKSHEKVQL",
+     "date": "2026-12-21T23:00:00+00:00"
+    }
+   ],
+   "image": null,
+   "first_seen": "2026-12-21T23:00:00+00:00",
+   "updated": "2026-12-21T23:00:00+00:00",
+   "matched": "Reckitt named in headline or opening paragraphs; topic keywords found"
+  },
+  {
+   "id": "6550108452",
+   "title": "Reckitt Benckiser shares fall after China ad crackdown prompts fresh guidance cut",
+   "companies": [
+    "Reckitt"
+   ],
+   "categories": [
+    "Business & Commercial",
+    "Economic"
+   ],
+   "materials": [],
+   "summary": [
+    "Reckitt Benckiser shares experienced a decline of nearly 8% after the company trimmed its revenue-growth guidance.",
+    "This reduction marks the second time during the year that the Lysol maker has lowered its revenue-growth projections.",
+    "The updated financial guidance follows stricter social-media marketing regulations in China, which adversely affected the company's overall performance."
+   ],
+   "sources": [
+    {
+     "name": "The Wall Street Journal on MSN",
+     "url": "https://www.msn.com/en-us/money/economy/reckitt-benckiser-shares-fall-after-china-ad-crackdown-prompts-fresh-guidance-cut/ar-AA2k6KX9",
+     "date": "2026-12-21T23:51:00+00:00"
+    }
+   ],
+   "image": null,
+   "first_seen": "2026-12-21T23:51:00+00:00",
+   "updated": "2026-12-21T23:51:00+00:00",
+   "matched": "Reckitt named in headline or opening paragraphs; topic keywords found"
+  },
+  {
+   "id": "2964808775",
+   "title": "Reckitt Shares Slide as China Setback Prompts Another Sales Cut",
+   "companies": [
+    "Reckitt"
+   ],
+   "categories": [
+    "Business & Commercial",
+    "Economic"
+   ],
+   "materials": [],
+   "summary": [
+    "Reckitt lowered its 2026 like-for-like core net revenue growth forecast to between 3% and 3.5%, down from the 3.5% to 4.5% guidance provided in October. Following the December 22 announcement, Reckitt's stock price fell 7.98% to 5,028 pence. The revenue forecast reduction was primarily attributed to weaker trading in China caused by tighter content restrictions on Chinese social-commerce channels. Consequently, fourth-quarter like-for-like revenue in China is projected to drop by a mid-teens percentage, though management expects growth in the region to resume in 2027.",
+    "Despite the downgraded revenue expectations, Reckitt maintained its adjusted profit outlook and kept its adjusted operating margin guidance for Core Reckitt and Mead Johnson Nutrition at 24.9% to 25.6%. The company is scheduled to release its full-year financial results on February 25. Previous third-quarter figures showed core revenue of £2.69 billion, up 3.3% like for like, with core volume contributing 0.1% growth alongside a 3.2% contribution from price and mix.",
+    "The group also previously reported a 1.3% decline in North American like-for-like third-quarter revenue, which was impacted by temporary Lysol manufacturing constraints. Regarding financing, Reckitt projected in October that its adjusted net finance expense would increase to between £390 million and £410 million in 2027, compared to £250 million to £270 million estimated for 2026."
+   ],
+   "sources": [
+    {
+     "name": "FINCHANNEL",
+     "url": "https://finchannel.com/reckitt-shares-slide-as-china-setback-prompts-another-sales-cut/145828/american-business-trends/stock-prices/2026/12/",
+     "date": "2026-12-22T02:32:00+00:00"
+    }
+   ],
+   "image": "https://finchannel.com/wp-content/uploads/2026/12/Reckitt-LSE-RKT.jpg",
+   "first_seen": "2026-12-22T02:32:00+00:00",
+   "updated": "2026-12-22T02:32:00+00:00",
+   "matched": "Reckitt named in headline or opening paragraphs; topic keywords found"
+  },
+  {
+   "id": "4921507844",
+   "title": "Reckitt cuts 2026 sales growth outlook as China trading weakens in Q4; shares fall",
+   "companies": [
+    "Reckitt"
+   ],
+   "categories": [
+    "Business & Commercial",
+    "Economic"
+   ],
+   "materials": [],
+   "summary": [
+    "Reckitt Benckiser cut its 2026 full-year net revenue growth outlook for its core business following weaker trading in China through the fourth quarter. Following the revised guidance, shares of the consumer health and hygiene group fell by more than 7%. The company kept its full-year profit margin and earnings expectations unchanged.",
+    "The maker of Dettol and Lysol now expects like-for-like net revenue growth for Core Reckitt to reach 3.0% to 3.5% in 2026. The revised figure incorporates lower trading expectations in China and excludes an approximate 70 basis point headwind associated with its divested Russia hygiene business. This update represents the second time Reckitt has reduced its revenue growth forecast in two months, after previously lowering the target to 3.5% to 4.5% in October.",
+    "In China, like-for-like net revenue is projected to fall in the mid-teens for the fourth quarter. Nevertheless, full-year revenue growth in China is expected to remain in the high single digits following a strong fourth quarter in 2025. Reckitt indicated that it still expects sales growth in China to resume in 2027."
+   ],
+   "sources": [
+    {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/reckitt-cuts-2026-sales-growth-080553787.html",
+     "date": "2026-12-22T00:05:00+00:00"
+    }
+   ],
+   "image": "https://s.yimg.com/lo/mysterio/api/150afeec82b96c8edfb05d7e98a23e7e5f1e6917dc328e2c1a7c8ecc4d4736fe/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fcv%2Fapiv2%2Fsocial%2Fimages%2Fyahoo_default_logo-1200x1200.png",
+   "first_seen": "2026-12-22T00:05:00+00:00",
+   "updated": "2026-12-22T00:05:00+00:00",
+   "matched": "Reckitt named in headline or opening paragraphs; topic keywords found"
+  },
+  {
+   "id": "7955477733",
+   "title": "Reckitt Benckiser trims revenue guidance again",
+   "companies": [
+    "Reckitt"
+   ],
+   "categories": [
+    "Business & Commercial",
+    "Economic"
+   ],
+   "materials": [],
+   "summary": [
+    "Lysol maker Reckitt Benckiser has reduced its revenue-growth guidance for the second time this year.",
+    "The decision to lower guidance comes as tighter regulations governing social-media marketing in China negatively affected the company's operations.",
+    "Following the announcement regarding the revised revenue-growth targets, the company's stock dropped by nearly 8%."
+   ],
+   "sources": [
+    {
+     "name": "The Wall Street Journal on MSN",
+     "url": "https://www.msn.com/en-us/news/other/reckitt-benckiser-trims-revenue-guidance-again/ar-AA2k6KX9",
+     "date": "2026-12-22T01:27:00+00:00"
+    }
+   ],
+   "image": null,
+   "first_seen": "2026-12-22T01:27:00+00:00",
+   "updated": "2026-12-22T01:27:00+00:00",
+   "matched": "Reckitt named in headline or opening paragraphs; topic keywords found"
+  },
+  {
+   "id": "3768165755",
+   "title": "Fact Check Confirms Nurofen Tablets Do Not Contain Graphene Oxide",
+   "companies": [
+    "Reckitt"
+   ],
+   "categories": [
+    "Business & Commercial"
+   ],
+   "materials": [],
+   "summary": [
+    "A social media video circulating online falsely claims that Nurofen tablets contain graphene oxide. The clip depicts an individual putting a week's worth of Nurofen Zavance tablets into a glass of water and using a magnet to attract a small amount of black material. Fact-checking charity Full Fact addressed the claim, confirming that Nurofen tablets do not contain graphene oxide.",
+    "According to Full Fact, the magnetic substance shown in the video is actually iron oxide black, which is used as a colouring agent in foods, cosmetics, and the pharmaceutical industry. The Therapeutic Goods Administration (TGA) in Australia publishes an ingredient list for Nurofen Zavance that explicitly includes iron oxide black and does not list graphene oxide. Full Fact noted that it has not replicated the experiment in the video or verified that the tablets used in the clip were Nurofen.",
+    "Regulatory authorities, including the European Medicines Agency and the UK's Medicines and Healthcare products Regulatory Agency (MHRA), have previously stated that no medicines containing graphene oxide are approved for use in Europe or the UK. Full Fact highlighted that false claims regarding medical ingredients can create unnecessary alarm and diminish trust in healthcare treatments."
+   ],
+   "sources": [
+    {
+     "name": "Full Fact",
+     "url": "https://fullfact.org/health/nurofen-graphene-oxide-false/",
+     "date": "2026-11-27T07:04:00+00:00"
+    }
+   ],
+   "image": "https://fullfact.org/media/images/nurofen-cropped.8ec7c86b.fill-1200x630.jpg",
+   "first_seen": "2026-11-27T07:04:00+00:00",
+   "updated": "2026-11-27T07:04:00+00:00",
    "matched": "Reckitt named in headline or opening paragraphs; topic keywords found"
   }
  ]
