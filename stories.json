@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T13:18:45.927722+00:00",
+ "updated": "2026-12-25T13:07:41.739735+00:00",
  "stories": [
   {
    "id": "8849709829",
@@ -1298,18 +1298,24 @@
    "summary": [
     "Reckitt Benckiser shares experienced a decline of nearly 8% after the company trimmed its revenue-growth guidance.",
     "This reduction marks the second time during the year that the Lysol maker has lowered its revenue-growth projections.",
-    "The updated financial guidance follows stricter social-media marketing regulations in China, which adversely affected the company's overall performance."
+    "The updated financial guidance follows stricter social-media marketing regulations in China, which adversely affected the company's overall performance.",
+    "Update, 22 Dec: Reckitt Benckiser has lowered its revenue-growth guidance for the second time this year. The decision follows challenging trading conditions in China, which were impacted by an advertising crackdown."
    ],
    "sources": [
     {
      "name": "The Wall Street Journal on MSN",
      "url": "https://www.msn.com/en-us/money/economy/reckitt-benckiser-shares-fall-after-china-ad-crackdown-prompts-fresh-guidance-cut/ar-AA2k6KX9",
      "date": "2026-12-21T23:51:00+00:00"
+    },
+    {
+     "name": "The Wall Street Journal",
+     "url": "https://www.wsj.com/business/retail/reckitt-benckiser-trims-revenue-guidance-again-6e19561b",
+     "date": "2026-12-22T01:24:00+00:00"
     }
    ],
    "image": null,
    "first_seen": "2026-12-21T23:51:00+00:00",
-   "updated": "2026-12-21T23:51:00+00:00",
+   "updated": "2026-12-22T01:24:00+00:00",
    "matched": "Reckitt named in headline or opening paragraphs; topic keywords found"
   },
   {
@@ -1421,6 +1427,93 @@
    "image": "https://fullfact.org/media/images/nurofen-cropped.8ec7c86b.fill-1200x630.jpg",
    "first_seen": "2026-11-27T07:04:00+00:00",
    "updated": "2026-11-27T07:04:00+00:00",
+   "matched": "Reckitt named in headline or opening paragraphs; topic keywords found"
+  },
+  {
+   "id": "8817268173",
+   "title": "Reckitt Shares Drop Following Warning on Fourth-Quarter Sales in China",
+   "companies": [
+    "Reckitt"
+   ],
+   "categories": [
+    "Business & Commercial",
+    "Economic"
+   ],
+   "materials": [],
+   "summary": [
+    "Reckitt Benckiser Group PLC shares fell 8% to 5,028p after the company warned that new restrictions on online marketing in China would cause a mid-teens percentage decline in fourth-quarter sales in the region. The group lowered its full-year like-for-like net revenue growth expectations for its core business to between 3% and 3.5%, while keeping its profit margin and earnings outlook intact.",
+    "The sales disruption in China stems from content restrictions imposed across Reckitt's fastest-growing e-commerce channels, alongside difficulties in the cross-border vitamins and supplements market impacting its Move Free brand. Reckitt stated it has adjusted its marketing content and observed early trading improvements, expecting recovery to carry into the first half of 2027. The group still anticipates high-single-digit revenue growth in China for the full year of 2026.",
+    "Outside of China, Reckitt expects fourth-quarter sales growth in Europe and North America due to strong demand for seasonal over-the-counter medications, though most financial benefits will materialize in the first quarter of 2027. Meanwhile, its Mead Johnson Nutrition business expects mid-single-digit revenue growth. The company reaffirmed its full-year adjusted operating margin guidance of 24.9% to 25.6% ahead of its final results announcement scheduled for 25 February 2027."
+   ],
+   "sources": [
+    {
+     "name": "Yahoo Finance UK",
+     "url": "https://uk.finance.yahoo.com/news/reckitt-warns-sharp-china-sales-072700387.html",
+     "date": "2026-12-21T18:27:00+00:00"
+    }
+   ],
+   "image": "https://s.yimg.com/lo/mysterio/api/b1b895c9551d1337077fb7ad6735046f679f225b48faf909e94c04fe3765757c/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fproactive_uk_164%2F464be2a254df090e16364ae1bc2033d6.jpg",
+   "first_seen": "2026-12-21T18:27:00+00:00",
+   "updated": "2026-12-21T18:27:00+00:00",
+   "matched": "Reckitt named in headline or opening paragraphs; topic keywords found"
+  },
+  {
+   "id": "2065487064",
+   "title": "DHL Supply Chain Launches Distribution Center for Reckitt in Klášterec nad Ohří",
+   "companies": [
+    "Reckitt"
+   ],
+   "categories": [
+    "Business & Commercial",
+    "Economic",
+    "Sustainability",
+    "ESG"
+   ],
+   "materials": [],
+   "summary": [
+    "DHL Supply Chain has officially opened a new distribution center in Klášterec nad Ohří, Czech Republic, to provide end-to-end logistics services for consumer goods manufacturer Reckitt and household care company Vestacy. Established under a multi-year contract in the Park Klášterec industrial park, the project was developed through a partnership between investment group Accolade and industrial developer GARBE Industrial Real Estate. The facility will handle logistics for Reckitt brands such as Finish, Vanish, and Nurofen, leveraging its strategic proximity to the German market.",
+    "The operational setup at the distribution center includes receiving, storage, dispatch, and returns handling, along with specialized storage and management for products requiring strict legislative and safety compliance. Integrated value-added services cover product kitting into retail packaging and the assembly of promotional display stands. The facility offers a total capacity of 64,000 pallets, 48 loading docks, three automated value-added service lines, and advanced warehouse management systems.",
+    "The launch of the logistics facility has created 200 new jobs in the Ústí nad Labem region. Employment opportunities extend beyond traditional warehouse operations to include specialized roles for information technology professionals and automated equipment maintenance technicians. Representatives from Reckitt noted that the hub will optimize operational and supply chain processes across Central Europe.",
+    "The Class A industrial facility was designed with a focus on energy efficiency and sustainable operations, aligning with EU taxonomy criteria and targeting a BREEAM Excellent certification. Key environmental features built into the site include a rooftop photovoltaic solar installation, energy-efficient LED lighting, electric vehicle charging stations, a green facade, and rainwater harvesting systems utilized for toilet flushing and landscape irrigation."
+   ],
+   "sources": [
+    {
+     "name": "dnoviny",
+     "url": "https://www.dnoviny.cz/spedice-logistika/dhl-supply-chain-bude-z-klasterce-nad-ohri-zajistovat-logistiku-pro-reckitt-a-vestacy",
+     "date": "2026-12-20T16:00:00+00:00"
+    }
+   ],
+   "image": "https://www.dnoviny.cz/assets/images/95654117ee24fc5fef3a0b9f3c67154d/24431-825.jpg",
+   "first_seen": "2026-12-20T16:00:00+00:00",
+   "updated": "2026-12-20T16:00:00+00:00",
+   "matched": "Reckitt named in headline or opening paragraphs; topic keywords found"
+  },
+  {
+   "id": "5073257394",
+   "title": "Reckitt shares plunge 8% as China sales warning rattles investors",
+   "companies": [
+    "Reckitt"
+   ],
+   "categories": [
+    "Business & Commercial",
+    "Economic"
+   ],
+   "materials": [],
+   "summary": [
+    "Reckitt Benckiser Group PLC shares fell 8% to 5,028p on Tuesday morning after the consumer goods giant warned that tighter online marketing restrictions in China would lead to a mid-teens percentage decline in fourth-quarter sales in the country. Following the setback, the company updated its expectation for full-year like-for-like net revenue growth for its core business to between 3% and 3.5%, while maintaining its overall profit margin and earnings expectations.",
+    "The fall in Chinese sales was largely attributed to significant new content restrictions introduced across Reckitt's fastest-growing online sales channels. In addition, ongoing difficulties in the cross-border vitamins and supplements market affected sales of its Move Free brand. Reckitt stated that it has adapted its content to meet the new regulations and is seeing early improvements in reaching consumers, which it expects to persist into the first half of 2027.",
+    "Despite the fourth-quarter reduction in sales in China, Reckitt expects to record high-single-digit revenue growth in the country for full-year 2026, alongside further growth in the following year. Meanwhile, fourth-quarter sales in Europe and North America are projected to grow, bolstered by stronger demand for seasonal over-the-counter medicines."
+   ],
+   "sources": [
+    {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/reckitt-warns-sharp-china-sales-072700416.html",
+     "date": "2026-12-21T23:27:00+00:00"
+    }
+   ],
+   "image": "https://s.yimg.com/lo/mysterio/api/557049dd84c80f1dadb8d11030e13cd0fa3e3667051cff643d87a858eb30d5cc/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fproactive_us_504%2F464be2a254df090e16364ae1bc2033d6.jpg",
+   "first_seen": "2026-12-21T23:27:00+00:00",
+   "updated": "2026-12-21T23:27:00+00:00",
    "matched": "Reckitt named in headline or opening paragraphs; topic keywords found"
   }
  ]
