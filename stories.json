@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T12:30:51.756986+00:00",
+ "updated": "2026-12-27T12:43:32.126662+00:00",
  "stories": [
   {
    "id": "8849709829",
@@ -1583,6 +1583,33 @@
    "first_seen": "2026-12-23T08:35:00+00:00",
    "updated": "2026-12-23T08:35:00+00:00",
    "matched": "Reckitt named in headline or opening paragraphs; topic keywords found"
+  },
+  {
+   "id": "1351048273",
+   "title": "Urgent 'do not eat' warning for 6 Jacob's and Penguin snacks sold at Tesco, Asda and Sainsbury's",
+   "companies": [
+    "Pladis"
+   ],
+   "categories": [
+    "Business & Commercial"
+   ],
+   "materials": [],
+   "summary": [
+    "Food manufacturer Pladis has issued a recall for six varieties of savoury snacks following a packaging error where incorrect products were placed inside packaging. The Food Standards Agency (FSA) confirmed that the impacted items may contain undeclared milk, creating a potential health risk for individuals with an allergy or intolerance to milk or milk constituents.",
+    "The precautionary action expands a previous recall that initially covered McVitie's Penguin Bites Lightly Salted Flavour and Salt and Vinegar Flavour Baked Snack Crackers. The updated notice now encompasses Jacob's Cracker Crisps Sea Salt & Balsamic Vinegar, Jacob's Bites Smoked Paprika, Jacob's Bites Salt & Vinegar, and Jacob's Bites Frank's Red Hot across specific best-before dates. The recalled products were available at major UK supermarkets, including Tesco, Asda, Sainsbury's, Morrisons, and Waitrose.",
+    "Pladis has issued point-of-sale notices informing customers about the recall and advising those with milk allergies or intolerances not to consume the snacks. Affected consumers can return the items to the place of purchase for a full refund or contact Pladis Consumer Care. The company also issued an apology to customers for failing to match the packaging label with the product contents."
+   ],
+   "sources": [
+    {
+     "name": "Wales Online",
+     "url": "https://www.walesonline.co.uk/whats-on/food-drink-news/urgent-do-not-eat-warning-35078050",
+     "date": "2026-12-19T02:01:00+00:00"
+    }
+   ],
+   "image": "https://i2-prod.walesonline.co.uk/article35077971.ece/ALTERNATES/s1200d/0_GettyImages-2292326566.jpg",
+   "first_seen": "2026-12-19T02:01:00+00:00",
+   "updated": "2026-12-19T02:01:00+00:00",
+   "matched": "Pladis named in headline or opening paragraphs; topic keywords found"
   }
  ]
 }
