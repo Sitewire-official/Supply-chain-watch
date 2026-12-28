@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T12:43:32.126662+00:00",
+ "updated": "2026-12-28T15:40:33.997920+00:00",
  "stories": [
   {
    "id": "8849709829",
@@ -208,34 +208,6 @@
    "image": null,
    "first_seen": "2026-10-09T04:19:00+00:00",
    "updated": "2026-10-09T04:19:00+00:00",
-   "matched": "Pladis named in headline or opening paragraphs; topic keywords found"
-  },
-  {
-   "id": "7958618531",
-   "title": "Pladis annual revenue exceeds £3.3bn while commodity inflation weighs on profits",
-   "companies": [
-    "Pladis"
-   ],
-   "categories": [
-    "Business & Commercial",
-    "Economic"
-   ],
-   "materials": [],
-   "summary": [
-    "Pladis Global reported its annual financial results for the year ended December 31, 2025, showing a 1.2% year-on-year increase in total sales to £3.3bn (€3.8bn). Despite the revenue growth, the company experienced declines in profitability. EBITDA decreased by 4.2% from £494.5m to £473.7m, while operating profit dropped 12.4% from £344.4m to £301.6m.",
-    "The multinational food manufacturer attributed the profit reductions to commodity inflation, currency volatility, and broader macroeconomic headwinds across the industry. Despite these cost pressures, branded products generated 90% of the company's total turnover. Key flagship brands such as McVitie’s, Flipz, and Godiva helped maintain consumer sales at premium price points.",
-    "Operating in more than 110 countries, Pladis focused on deepening its presence in both established and emerging markets during 2025. To support long-term growth, the company invested £100.5m in capital expenditure to enhance capacity, productivity, efficiency, and resilience across its manufacturing network."
-   ],
-   "sources": [
-    {
-     "name": "FoodNavigator",
-     "url": "https://www.foodnavigator.com/Article/2026/09/29/pladis-sales-top-33bn-but-profits-take-a-hit/",
-     "date": "2026-09-29T07:55:00+00:00"
-    }
-   ],
-   "image": "https://www.foodnavigator.com/resizer/v2/MH6AVUSGYJEV7C3ZB325DLVJCA.jpg?auth=0419b9464636887634a7319b7791156bb5f2ff1a52c566b9b3d37b31e215c661&amp;width=1200&amp;height=630&amp;smart=true",
-   "first_seen": "2026-09-29T07:55:00+00:00",
-   "updated": "2026-09-29T07:55:00+00:00",
    "matched": "Pladis named in headline or opening paragraphs; topic keywords found"
   },
   {
@@ -1610,6 +1582,34 @@
    "first_seen": "2026-12-19T02:01:00+00:00",
    "updated": "2026-12-19T02:01:00+00:00",
    "matched": "Pladis named in headline or opening paragraphs; topic keywords found"
+  },
+  {
+   "id": "6471261374",
+   "title": "Reckitt Benckiser Cuts Annual Growth Guidance Following China Slowdown",
+   "companies": [
+    "Reckitt"
+   ],
+   "categories": [
+    "Business & Commercial",
+    "Economic"
+   ],
+   "materials": [],
+   "summary": [
+    "Reckitt Benckiser has lowered its overall annual growth expectations to a range of 3% to 3.5% due to weakening trading conditions in China. This adjustment marks another downgrade for the company, which previously cut its growth projections in October from 4%-5% to 3.5%-4.5% following manufacturing disruptions in North America. Despite the reduced revenue outlook, Reckitt stated that it still expects its profits to align with existing expectations.",
+    "The group attributed its fourth-quarter slowdown in China to new restrictions on published content across social e-commerce channels affecting brands like Durex and Dettol. Reckitt reported that it quickly adapted its messaging to address these changes and expects improvements to continue into the first half of 2027. The company is also facing a sector-wide slowdown in vitamins, supplements, and minerals within China, leading to anticipated double-digit declines in like-for-like revenues for the market.",
+    "Conversely, Reckitt expects fourth-quarter like-for-like sales growth in Europe and North America, supported by higher demand for over-the-counter cold and flu products such as Nurofen. Following the announcement of the revised targets, Reckitt's stock dropped over 8% in morning trading. Analysts at Jefferies noted that investors are likely to remain cautious until there is clear evidence of a recovery in China and greater clarity regarding the social e-commerce restrictions."
+   ],
+   "sources": [
+    {
+     "name": "The Grocer",
+     "url": "https://www.thegrocer.co.uk/news/reckitt-benckiser-cuts-growth-forecasts-again-on-china-slowdown/727123.article",
+     "date": "2026-12-21T16:00:00+00:00"
+    }
+   ],
+   "image": "https://dmrqkbkq8el9i.cloudfront.net/Pictures/1024x536/4/9/2/414492_reckittotc_497142.jpg",
+   "first_seen": "2026-12-21T16:00:00+00:00",
+   "updated": "2026-12-21T16:00:00+00:00",
+   "matched": "Reckitt named in headline or opening paragraphs; topic keywords found"
   }
  ]
 }
