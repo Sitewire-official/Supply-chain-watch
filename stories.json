@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T14:37:21.508562+00:00",
+ "updated": "2026-12-30T13:43:41.969527+00:00",
  "stories": [
   {
    "id": "8849709829",
@@ -1609,6 +1609,96 @@
    "image": "https://dmrqkbkq8el9i.cloudfront.net/Pictures/1024x536/4/9/2/414492_reckittotc_497142.jpg",
    "first_seen": "2026-12-21T16:00:00+00:00",
    "updated": "2026-12-21T16:00:00+00:00",
+   "matched": "Reckitt named in headline or opening paragraphs; topic keywords found"
+  },
+  {
+   "id": "6535542048",
+   "title": "Reckitt shares gain on $425 mln U.S. formula settlement, buyback halted",
+   "companies": [
+    "Reckitt"
+   ],
+   "categories": [
+    "Business & Commercial",
+    "Economic"
+   ],
+   "materials": [],
+   "summary": [
+    "Reckitt Benckiser shares rose over 2% after the company agreed to pay up to $425 million to settle the majority of U.S. lawsuits regarding specialized infant formula produced by its subsidiary, Mead Johnson. The litigation involves claims related to necrotizing enterocolitis (NEC) in premature infants. The agreement covers more than 15,000 total claims, including over 10,600 filed claims—representing more than 80% of filed NEC claims against the unit—and about 4,400 unfiled claims.",
+    "Reckitt will fund the settlement payments from existing cash between 2027 and 2028. Following the agreement, the company suspended the remainder of its £500 million share buyback program announced on July 29, having completed £150 million prior to the pause. Reckitt noted that it remains committed to returning surplus capital to shareholders.",
+    "Upon completion of the agreement, approximately 600 cases involving roughly 2,600 claims will remain active in federal and state courts. Mead Johnson denies any liability or wrongdoing, expects a significant reduction in the remaining cases following scrutiny, and will continue to defend them. The agreement also resolves the Watson case and leads to the withdrawal of its appeal, leaving Mead Johnson with no outstanding jury verdicts against it.",
+    "Update, 30 Dec: Reckitt Benckiser shares rose over 2% after the British consumer health and hygiene company agreed to pay up to $425 million to resolve most U.S. lawsuits concerning its specialized formula for premature infants. The resolution of the litigation came at the expense of halting the remainder of the company's £500 million share buyback program."
+   ],
+   "sources": [
+    {
+     "name": "Yahoo Finance UK",
+     "url": "https://uk.finance.yahoo.com/news/reckitt-shares-gain-425-mln-083652448.html",
+     "date": "2026-12-29T19:36:00+00:00"
+    },
+    {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/reckitt-shares-gain-425-mln-083652448.html",
+     "date": "2026-12-30T00:36:00+00:00"
+    }
+   ],
+   "image": "https://s.yimg.com/lo/mysterio/api/150afeec82b96c8edfb05d7e98a23e7e5f1e6917dc328e2c1a7c8ecc4d4736fe/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fcv%2Fapiv2%2Fsocial%2Fimages%2Fyahoo_default_logo-1200x1200.png",
+   "first_seen": "2026-12-29T19:36:00+00:00",
+   "updated": "2026-12-30T00:36:00+00:00",
+   "matched": "Reckitt named in headline or opening paragraphs; topic keywords found"
+  },
+  {
+   "id": "6998877917",
+   "title": "Reckitt agrees to pay up to $425 million to settle baby formula claims",
+   "companies": [
+    "Reckitt"
+   ],
+   "categories": [
+    "Business & Commercial",
+    "Economic",
+    "ESG"
+   ],
+   "materials": [],
+   "summary": [
+    "Reckitt Benckiser Group PLC has agreed to pay up to $425 million to settle more than 15,000 baby formula lawsuits in the United States. The agreement addresses over 80% of claims brought against its infant nutrition subsidiary, Mead Johnson, which alleged that its specialist formula for premature babies caused health issues.",
+    "The settlement is expected to clear a major hurdle for the potential sale of Mead Johnson. Chief Executive Kris Licht had previously indicated that selling the subsidiary was likely to follow the resolution of its legal liabilities. Reckitt originally purchased Mead Johnson in 2017 for £13.2 billion, but has since classified it as a non-core asset and written its valuation down to £3.9 billion.",
+    "Payments under the settlement will be drawn from existing cash reserves and are expected to occur in 2027 and 2028, depending on final claimant participation. In conjunction with the settlement agreement, Reckitt suspended the remaining £350 million of its £500 million share buyback programme, after having repurchased £150 million worth of shares since July."
+   ],
+   "sources": [
+    {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/healthcare/articles/reckitt-agrees-pay-425-million-080000763.html",
+     "date": "2026-12-30T00:00:00+00:00"
+    }
+   ],
+   "image": "https://s.yimg.com/lo/mysterio/api/68c74e9c5cd34a3abd7a1a319a12dca075ad624acf799a4515e50030bbe7f5ae/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fproactive_us_504%2Fc409412d3f49b0cc9871f6d78351ebe3.jpg",
+   "first_seen": "2026-12-30T00:00:00+00:00",
+   "updated": "2026-12-30T00:00:00+00:00",
+   "matched": "Reckitt named in headline or opening paragraphs; topic keywords found"
+  },
+  {
+   "id": "4925002681",
+   "title": "Reckitt Resolves Over 80% of U.S. NEC Litigation Claims Against Mead Johnson",
+   "companies": [
+    "Reckitt"
+   ],
+   "categories": [
+    "Business & Commercial"
+   ],
+   "materials": [],
+   "summary": [
+    "Reckitt Benckiser Group plc announced an agreement to resolve more than 15,000 claims against its subsidiary, Mead Johnson, regarding necrotizing enterocolitis (NEC) litigation in the United States. The agreement covers over 10,600 filed claims in U.S. federal and state courts, representing more than 80% of the filed NEC-related lawsuits naming Mead Johnson.",
+    "In addition to the filed lawsuits concerning specialized preterm hospital nutrition products, the agreement resolves approximately 4,400 unfiled claims from individuals who have retained legal counsel. Under the terms of the settlement, Mead Johnson will pay up to $425 million, with the total financial commitment subject to reduction based on claimant participation levels.",
+    "Following three consecutive favorable jury verdicts and the reversal of the Watson verdict by the Illinois Fifth District Court of Appeal, Mead Johnson currently has no outstanding jury verdicts against it in the NEC litigation. The announced agreement includes the settlement of the Watson case and the withdrawal of the appeal, while Mead Johnson expressly denies any liability."
+   ],
+   "sources": [
+    {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/healthcare/articles/reckitt-resolves-more-80-filed-070600376.html",
+     "date": "2026-12-29T23:06:00+00:00"
+    }
+   ],
+   "image": "https://s.yimg.com/lo/mysterio/api/150afeec82b96c8edfb05d7e98a23e7e5f1e6917dc328e2c1a7c8ecc4d4736fe/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fcv%2Fapiv2%2Fsocial%2Fimages%2Fyahoo_default_logo-1200x1200.png",
+   "first_seen": "2026-12-29T23:06:00+00:00",
+   "updated": "2026-12-29T23:06:00+00:00",
    "matched": "Reckitt named in headline or opening paragraphs; topic keywords found"
   }
  ]
