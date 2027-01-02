@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T14:34:19.284330+00:00",
+ "updated": "2027-01-02T13:05:46.629624+00:00",
  "stories": [
   {
    "id": "8849709829",
@@ -1897,6 +1897,34 @@
    "first_seen": "2026-10-12T17:01:00+00:00",
    "updated": "2026-10-12T17:01:00+00:00",
    "matched": "Pladis named in the article body (not the opening); confirmed by AI relevance check; topic keywords found"
+  },
+  {
+   "id": "1215300639",
+   "title": "Reckitt In FTSE 100 Focus: Health and Hygiene Brands Face Retailer Inventories and Category Competition",
+   "companies": [
+    "Reckitt"
+   ],
+   "categories": [
+    "Business & Commercial",
+    "Economic"
+   ],
+   "materials": [],
+   "summary": [
+    "Reckitt Benckiser Group PLC (LSE:RKT) declined in morning London trading following the holiday break, with its stock quoted lower against the upward direction of the morning large-cap market. The FTSE 100 constituent operates within the household hygiene and health sectors, supplying retailers whose specific ordering cycles can differ from direct end-consumer usage.",
+    "The value generated from each unit for Reckitt is shaped by pricing, promotions, and changes in product mix. Based on displayed figures, Reckitt's trailing net result is positive, although its displayed trailing revenue is lower on comparison. Additionally, the company's displayed forward earnings multiple sits above its trailing multiple, reflecting future expectations rather than established reported results.",
+    "Reckitt's ongoing outlook depends on volume trends, pricing power, and progress in cost control across reporting periods. Key operational risks include potential slippage in pricing power, slowdowns in category volume trends, and broader economic uncertainty as consumer goods companies continue to balance input costs against price adjustments."
+   ],
+   "sources": [
+    {
+     "name": "Kalkine Media",
+     "url": "https://kalkinemedia.com/uk/stocks/consumer/reckitt-lserkt-in-ftse-100-focus-health-and-hygiene-brands-face-retailer-inventories-and-category-competition",
+     "date": "2026-12-29T07:00:00+00:00"
+    }
+   ],
+   "image": "https://kalkinemedia.com/storage/uploads/original/shutterstock_2477059973_12_29_2026_13_56_45_896949.jpg",
+   "first_seen": "2026-12-29T07:00:00+00:00",
+   "updated": "2026-12-29T07:00:00+00:00",
+   "matched": "Reckitt named in headline or opening paragraphs; topic keywords found"
   }
  ]
 }
